@@ -85,7 +85,7 @@ details{border-top:1px solid var(--rule)}details:last-of-type{border-bottom:1px 
 summary{cursor:pointer;font-weight:600;padding-block:.9rem}details p{padding-bottom:1.1rem}
 .end{background:var(--blue);color:#fff;text-align:start}.end p{margin-bottom:1.5rem;color:#dcedf5}.end :focus-visible{outline-color:#fff}
 footer{background:#07344f;color:#dcedf5;font-size:1rem}footer .wrap{display:flex;flex-wrap:wrap;gap:.25rem 2rem;padding-block:1.5rem}footer a{color:#fff}
-.doc{padding-block:3rem 4rem}.doc h1{font-size:clamp(2.2rem,1.6rem + 2.6vw,3.25rem);margin-bottom:1rem}.doc h2{font-size:1.5rem;margin:2rem 0 .5rem}.doc p+p{margin-top:.75rem}.doc ul{margin:.5rem 0 .75rem;padding-inline-start:1.25rem}
+.doc{padding-block:3rem 4rem}.doc h1{font-size:clamp(2.2rem,1.6rem + 2.6vw,3.25rem);margin-bottom:1rem}.doc h2{font-size:1.5rem;margin:2rem 0 .5rem}.doc li+li{margin-top:.35rem}.ur{line-height:2.25;margin-block:2rem;padding-top:.5rem;border-top:1px solid var(--rule)}.ur h2{line-height:1.95;letter-spacing:0}.doc p+p{margin-top:.75rem}.doc ul,.doc ol{margin:.5rem 0 .75rem;padding-inline-start:1.25rem}
 
 @media (min-width:56rem){.hero .wrap{grid-template-columns:1.05fr 1fr;gap:4rem}.two{grid-template-columns:1.2fr 1fr}}
 @media (max-width:26rem){.top nav{gap:0 1rem}.reg td{font-size:1rem}.reg th{font-size:.8rem}.reg th,.reg td{padding-inline:.2rem}.reg th:first-child,.reg td:first-child{width:3.4rem;padding-inline-start:.7rem}.reg th:last-child,.reg td:last-child{padding-inline-end:.7rem}.cta{text-align:center}}
